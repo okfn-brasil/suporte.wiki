@@ -8,7 +8,7 @@ Exceto por eventual erro de manipulação, o usuário *postgres* já existe tant
 Na sequencia abaixo o `CREATE USER`  indicará erro mas é apenas sinal de que está em conformidade com os padrões. O `GRANT` reforça o uso da senha padrão.
 
 ```sh
-sudo -u postgres psql
+sudo -u postgres psql  # aguarde feedback para senha, depois entre com o resto abaixo
 CREATE USER postgres WITH PASSWORD 'postgres';
 GRANT ALL PRIVILEGES ON DATABASE postgres to postgres;
 \q
@@ -16,5 +16,15 @@ GRANT ALL PRIVILEGES ON DATABASE postgres to postgres;
 
 Para criar uma base qualquer é o mesmo `sudo -u postgres psql`  com `CREATE DATABASE novaBase;`.
 
-Até aqui não temos ainda garantia de que os comandos padronizados de `psql`  utilizados em centenas de scripts e tutoriais irão funcionar... Falta garantir no UBUNTU que ...
+Até aqui não temos ainda garantia de que os comandos padronizados de `psql`  utilizados em centenas de scripts e tutoriais irão funcionar... Falta garantir no UBUNTU que o usuário *postgres*  esteja nas configurações do shell.
+
+### Configurando o shell
+
+... Se no seu terminal (ou `ssh`), com usuário root (ou `suso su`), o comando `PGPASSWORD=postgres psql -U postgres` não funcionar automaticamente, sem pedir senha, é sinal precisa configurar.
+
+https://stackoverflow.com/a/26735105/287948
+
+(trust depois md5)
+
+ 
 
