@@ -1,0 +1,1 @@
+Para as convenções adotadas, ver https://downloads.mariadb.org/mariadb/repositories/#mirror=UFSCar&distro=Ubuntu&distro_release=xenial--ubuntu_xenial&version=10.2
