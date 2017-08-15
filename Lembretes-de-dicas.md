@@ -13,4 +13,10 @@ Outro caso típico: nos primórdios da Wikipedia, ela foi muito criticada e até
 2. A de que o coletivo redator da Wikipédia (nós!) tem capacidade igual ou maior do que os senhores doutores que eram pagos para manter conteúdos nas enciclopédias tradicionais. <br/>É um preconceito, mas em parte se justifica pois um coletivo desorganizado, por maior que seja, pode ser pior do que uma pessoa sozinha produzindo.  O Linux, a Wikipedia, etc. todos esses projetos de manutenção aberta, na verdade não são tão abertos: as fronteiras são abertas, é muito simples e fácil ajudar nos rascunho, mas há um critério de **maturidade do processo** (e indiretamente dos colabores) que restringe a entrada nos conteúdos destacados da Wikipedia ou nos pacotes *stable* do Linux.
  
 
+## Ingressos para eventos
+Abertura, encerramento, sobretudo premiação, são momentos quando se espera um público maior. Como nem sempre o espaço e acomodações confortáveis são abundantes, o ideal é pedir que os interessados façam suas reservas antecipadas. Alguns sites e aplicativos fazem isso. Exemplos
+
+* Ticket do EventBrite usado no HackInSampa, https://www.eventbrite.com.br/mytickets/658435811/   
+* ... 
+* Listar aqui os abertos
 
