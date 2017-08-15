@@ -2,6 +2,8 @@
 
 * comando git para conferir o número de commits sobre um arquivo: ?
 
+* Uso do diff-meld como nativo do comando git diff. https://nathanhoad.net/how-to-meld-for-git-diffs-in-ubuntu-hardy (ver se tem algo mais moderno).  O Atom novo também tem algo, mas requer instruções para não nos perdermos nos mil e um recursos e teclas de atalho do Atom.
+
 ## Mudando antigos vicios
 
 A Internet está recheada de instruções de "como fazer" as coisas, que em algum momento ficaram muito populares, eram boas, mas no momento estão ultrapassadas... [Caso típico](https://unix.stackexchange.com/a/159114/130402): sempre foi um contra-senso não usar o `apt` para instalar pacotes `.deb`, todo mundo perguntava "como faz?" e as melhores respostas eram sempre "usando `dpkg -i`"... Hoje sabemos que é possível enfim usar `apt install ./name.deb`, mas não é o que a Internet diz.
