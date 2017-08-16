@@ -1,3 +1,5 @@
+* usar https://censys.io para análise de certificados. Exemplos de "diário Oficial" de certificados em https://crt.sh/?id=188871805  e https://crt.sh/?q=ok.org.br
+
 * comando git para verificar commit (ou data) de criação de um arquivo, ou seja, sua primeira inclusão no git: https://stackoverflow.com/a/13598028/287948
 
 * comando git para conferir o número de commits sobre um arquivo: ?
