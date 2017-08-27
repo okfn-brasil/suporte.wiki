@@ -1,3 +1,5 @@
+(texto transferido para https://github.com/UnB-CIDACS/observatorio-jats/blob/master/docs/instalacao_ubuntu16.md )
+
 Apenas em caso de desespero use `sudo -u postgres psql`, e não irá funcionar em qualquer pasta ou pipe, é apenas para ter acesso ao `psql`.
 
 ## Padronização do acesso ao usuário *postgres*
